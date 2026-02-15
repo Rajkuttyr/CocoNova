@@ -1,0 +1,85 @@
+body{
+margin:0;
+font-family:Arial;
+background:#fff8f0;
+color:#3e2723;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+background:#3e2723;
+color:white;
+}
+
+.logo-container{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo{
+width:50px;
+animation:rotate 10s linear infinite;
+}
+
+@keyframes rotate{
+100%{transform:rotate(360deg);}
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+nav a:hover{
+color:#d4af37;
+}
+
+.hero{
+text-align:center;
+padding:100px 20px;
+background:#f5e1c8;
+}
+
+.hero button{
+padding:12px 25px;
+background:#3e2723;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.hero button:hover{
+background:#d4af37;
+color:black;
+}
+
+.products{
+text-align:center;
+padding:50px;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:#fff;
+padding:20px;
+width:200px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#3e2723;
+color:white;
+}
